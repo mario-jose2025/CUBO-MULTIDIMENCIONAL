@@ -1,0 +1,202 @@
+﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="e7f1f42a-2039-4ce3-8f24-8dafcbd3eb8b" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Hecho Factura</ID>
+  <Name>Hecho Factura</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>100</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="8348fb70-7501-4ed4-bc34-d9df473ffdea">
+    <DataSourceViewID>Datawarehouse</DataSourceViewID>
+  </Source>
+  <ErrorConfiguration dwd:design-time-name="87809b73-fa43-4e02-b8f8-5c332c8d709a">
+    <KeyNotFound>ReportAndStop</KeyNotFound>
+    <KeyDuplicate>ReportAndStop</KeyDuplicate>
+    <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
+  </ErrorConfiguration>
+  <CurrentStorageMode>Molap</CurrentStorageMode>
+  <Attributes>
+    <Attribute dwd:design-time-name="1c0982ba-75c1-49db-9d9c-48e2cac502f5">
+      <ID>Id Factura</ID>
+      <Name>Id Factura</Name>
+      <Usage>Key</Usage>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="19f8ef32-05d4-4626-8e31-efbf170f1b77">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="6532f81a-68e3-4191-b57e-89c1142b35bd">
+            <TableID>dbo_HechoFactura</TableID>
+            <ColumnID>idFactura</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="68972169-cbad-4330-a1c8-8bdf06cd8c3e">
+          <AttributeID>Id Paciente</AttributeID>
+          <Name>Id Paciente</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="afd29126-6b03-4953-9634-35df8b20aa35">
+          <AttributeID>Id Medico</AttributeID>
+          <Name>Id Medico</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="eed9dcd0-66b3-4462-ae8c-fc963eb2b6f1">
+          <AttributeID>Id Consulta</AttributeID>
+          <Name>Id Consulta</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="4053461b-7a19-47c0-b94b-36278befb72b">
+          <AttributeID>Id Examen</AttributeID>
+          <Name>Id Examen</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="49b0575c-e5ff-48ea-a453-dd990c417020">
+          <AttributeID>Id Enfermedad</AttributeID>
+          <Name>Id Enfermedad</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="35b9a1fd-2abf-4dd8-8728-c665ff2ec4c4">
+          <AttributeID>Id Tiempo</AttributeID>
+          <Name>Id Tiempo</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="ef00ab5c-beab-43b6-b7b7-04c3b400b987">
+      <ID>Id Paciente</ID>
+      <Name>Id Paciente</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="0d9a39ba-0b4c-46f7-b5b9-5dc0e156546c">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="2fccdde0-cc20-4d62-b0fb-dc8a5ffc0f52">
+            <TableID>dbo_HechoFactura</TableID>
+            <ColumnID>idPaciente</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="56a3f7b9-aefe-41dd-9d43-5c338f6f4160">
+      <ID>Id Medico</ID>
+      <Name>Id Medico</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="ace21bf1-3e2b-4325-bb21-cfacfa20183c">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="c16be45e-f68c-4e99-bdd3-bc33a937b96d">
+            <TableID>dbo_HechoFactura</TableID>
+            <ColumnID>idMedico</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="db4afdba-be78-476c-b3ac-07ee07cbc527">
+      <ID>Id Consulta</ID>
+      <Name>Id Consulta</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="f14cf935-d188-46b4-b185-5206bf17e42e">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="7c42196c-0dfb-4598-9dd6-971d95409a05">
+            <TableID>dbo_HechoFactura</TableID>
+            <ColumnID>idConsulta</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="a9e972dc-c155-4e50-8666-e777f9004389">
+      <ID>Id Examen</ID>
+      <Name>Id Examen</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="f786313d-019d-44f2-b0cf-23b3edc55732">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="3a77394c-9e3f-41f5-ac89-8b2e64fec5bb">
+            <TableID>dbo_HechoFactura</TableID>
+            <ColumnID>idExamen</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="5e041ec0-61f6-4f7f-a7c7-9029318f21c0">
+      <ID>Id Enfermedad</ID>
+      <Name>Id Enfermedad</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="76c39403-b765-48de-8b16-820ee45238be">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="ee3dc7fa-4b7d-40dd-a314-6304d5a2e7f9">
+            <TableID>dbo_HechoFactura</TableID>
+            <ColumnID>idEnfermedad</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="7b571111-9105-469e-957c-83812d178f5c">
+      <ID>Id Tiempo</ID>
+      <Name>Id Tiempo</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="ba378215-1ee2-4ddc-be99-6fc348f3ae5f">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="f3ec8272-e267-4149-87b0-f6935a3f1cf0">
+            <TableID>dbo_HechoFactura</TableID>
+            <ColumnID>idTiempo</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+  </Attributes>
+  <ddl300:ProcessingState>Unprocessed</ddl300:ProcessingState>
+</Dimension>

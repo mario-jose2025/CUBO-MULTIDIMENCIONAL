@@ -1,0 +1,600 @@
+﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="06931867-bc07-427d-91f8-653d222aa166" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Datawarehouse</ID>
+  <Name>Datawarehouse</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="14" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-8916" scrolltop="1114" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="75" x="24807" y="12298" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="1" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="010000009001b0300100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimEnfermedad" left="10820" top="1993" logicalid="1" controlid="1" masterid="0" hint1="0" hint2="0" width="3810" height="3387" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000e20e00003b0d0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_DimEnfermedad" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="HechoFactura" left="5420" top="4707" logicalid="2" controlid="2" masterid="0" hint1="0" hint2="0" width="3000" height="4106" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000b80b00000a100000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_HechoFactura" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimMedico" left="2492" top="13927" logicalid="3" controlid="3" masterid="0" hint1="0" hint2="0" width="3387" height="4106" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e00003b0d00000a100000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_DimMedico" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimTiempo" left="20" top="4886" logicalid="4" controlid="4" masterid="0" hint1="0" hint2="0" width="3000" height="3747" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000b80b0000a30e0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_DimTiempo" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimPaciente" left="10820" top="7780" logicalid="5" controlid="5" masterid="0" hint1="0" hint2="0" width="3387" height="3747" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e00003b0d0000a30e0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_DimPaciente" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimConsulta" left="8279" top="13927" logicalid="6" controlid="6" masterid="0" hint1="0" hint2="0" width="3069" height="1947" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000fd0b00009b070000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_DimConsulta" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimExamen" left="4970" top="0" logicalid="7" controlid="7" masterid="0" hint1="0" hint2="0" width="3450" height="2307" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e00007a0d000003090000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_DimExamen" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="8120" top="3287" logicalid="8" controlid="8" masterid="0" hint1="0" hint2="0" width="3000" height="2673" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[HechoFactura-DimEnfermedad]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="1" destid="2" sourceattachpoint="18" destattachpoint="13" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="10820" y="3686" />
+              <point x="9620" y="3686" />
+              <point x="9620" y="5660" />
+              <point x="8420" y="5660" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="8120" top="7010" logicalid="9" controlid="9" masterid="0" hint1="0" hint2="0" width="3000" height="3043" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[HechoFactura-DimPaciente]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="5" destid="2" sourceattachpoint="16" destattachpoint="19" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="10820" y="9653" />
+              <point x="9620" y="9653" />
+              <point x="9620" y="7310" />
+              <point x="8420" y="7310" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="3786" top="8513" logicalid="10" controlid="10" masterid="0" hint1="0" hint2="0" width="2334" height="5914" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[HechoFactura-DimMedico]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="3" destid="2" sourceattachpoint="4" destattachpoint="1" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="4185" y="13927" />
+              <point x="4185" y="11370" />
+              <point x="5820" y="11370" />
+              <point x="5820" y="8813" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="7170" top="8513" logicalid="11" controlid="11" masterid="0" hint1="0" hint2="0" width="3043" height="5914" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[HechoFactura-DimConsulta]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="6" destid="2" sourceattachpoint="4" destattachpoint="7" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="9813" y="13927" />
+              <point x="9813" y="11370" />
+              <point x="7470" y="11370" />
+              <point x="7470" y="8813" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="6296" top="1808" logicalid="12" controlid="12" masterid="0" hint1="0" hint2="0" width="924" height="3199" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[HechoFactura-DimExamen]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="7" destid="2" sourceattachpoint="5" destattachpoint="4" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="6695" y="2307" />
+              <point x="6695" y="3507" />
+              <point x="6920" y="3507" />
+              <point x="6920" y="4707" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="2720" top="6360" logicalid="13" controlid="13" masterid="0" hint1="0" hint2="0" width="3000" height="799" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[HechoFactura-DimTiempo]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="4" destid="2" sourceattachpoint="17" destattachpoint="16" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="3020" y="6759" />
+              <point x="4220" y="6759" />
+              <point x="4220" y="6760" />
+              <point x="5420" y="6760" />
+            </connector>
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-8916</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>1114</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>20</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>75</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Dimensions>
+    <Dimension dwd:design-time-name="71c42981-84a2-4c71-b8ef-76674dc0ff9d">
+      <ID>Hecho Factura</ID>
+      <Name>Hecho Factura</Name>
+      <DimensionID>Hecho Factura</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="b020451a-e6f3-41ad-a801-906aa3600807">
+          <AttributeID>Id Factura</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="eb69b252-77ff-4f6c-ab59-4b9812779533">
+          <AttributeID>Id Paciente</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="0aa6fbe7-9f86-4b0b-84fa-6a2f5ab7fb78">
+          <AttributeID>Id Medico</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="c2460784-940a-45fb-a70d-a231c3249f54">
+          <AttributeID>Id Consulta</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="efb8a5f2-0ed7-49d3-9fec-7ee2db089c07">
+          <AttributeID>Id Examen</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="760fb4ae-ee44-4407-a89d-b604c3649550">
+          <AttributeID>Id Enfermedad</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="b61c0cc5-5da3-4295-b0fa-cd1fe740fa32">
+          <AttributeID>Id Tiempo</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="d811fba0-9d86-4440-9f7c-d866c77c439e">
+      <ID>Dim Paciente</ID>
+      <Name>Dim Paciente</Name>
+      <DimensionID>Dim Paciente</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="802dda59-adfa-4e32-868a-22a1f6a435e5">
+          <AttributeID>Id Paciente</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="0d13889c-a3e5-486e-bd7a-42e7ee2e5101">
+          <AttributeID>Codigo Paciente</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="ba7ece78-a4d1-4b95-9b03-7caa7d288a45">
+          <AttributeID>Nombres</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="2b595b25-e54f-4188-b44b-94de1898d72d">
+          <AttributeID>Apellidos</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="8f4d21fc-06a1-4b90-a5f1-b2a7c3345a37">
+          <AttributeID>Genero</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="3f4ed1dd-2569-4efc-9739-b68f5ea0cf99">
+          <AttributeID>Fecha Nacimiento</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="bc598ad2-8bd3-4e1a-8293-f1558c9e6ac5">
+      <ID>Dim Medico</ID>
+      <Name>Dim Medico</Name>
+      <DimensionID>Dim Medico</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="b0794ab9-bf54-42f9-a739-36fc1962b59c">
+          <AttributeID>Id Medico</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="f106e881-b52b-49bd-a0d0-0838aab0d850">
+          <AttributeID>Codigo Medico</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="76f6e4a7-dcc3-4ded-ad7d-4c8776bfb917">
+          <AttributeID>Nombres</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="74687b17-7ac0-439b-8e6b-46321701c473">
+          <AttributeID>Apellidos</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="3d1c0e0d-dc1e-4a29-9db3-39706adabebd">
+          <AttributeID>Fecha Nacimiento</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="b33e7536-dded-4632-980a-fb74895be2a7">
+          <AttributeID>Especialidad</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="73845447-8e2d-4995-906c-cdd1fc1c5acb">
+      <ID>Dim Consulta</ID>
+      <Name>Dim Consulta</Name>
+      <DimensionID>Dim Consulta</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="9f2f4e39-347e-4dcf-88ee-02141f1bc51e">
+          <AttributeID>Id Consulta</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="a7083c68-583a-46b7-9068-6ec9ee3b83ff">
+          <AttributeID>Fecha Consulta</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="f2785a9d-1b6e-4e8f-b76b-b0f3479e578c">
+          <AttributeID>Motivo</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="0541b76a-30eb-4cea-b430-7286513acb1a">
+      <ID>Dim Examen</ID>
+      <Name>Dim Examen</Name>
+      <DimensionID>Dim Examen</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="1bad2df9-13af-400b-ad8e-310dc5f1d030">
+          <AttributeID>Id Examen</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="a6ff4c66-6b07-4005-a876-59c3f62f36dd">
+          <AttributeID>Num Examen</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="e222dc68-686c-48c8-a183-99329983a25e">
+          <AttributeID>Fecha Realizacion</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="bdff96a5-86c0-42d1-ac63-7c2ffcbcdb8f">
+          <AttributeID>Descripcion</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="22e868fc-4823-40d7-9ed7-e6b9f30d3a84">
+      <ID>Dim Enfermedad</ID>
+      <Name>Dim Enfermedad</Name>
+      <DimensionID>Dim Enfermedad</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="3461e66a-7ab3-4d72-b80c-acd7596d7fd3">
+          <AttributeID>Id Enfermedad</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="6627e7af-db29-4caf-a46c-e98c484e2d1d">
+          <AttributeID>Nombre Enfermedad</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="9866fd59-c197-484a-b73d-ac4848d1ece3">
+          <AttributeID>Descripcion</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="7a61a838-4190-499e-9758-9f3a251c4d69">
+          <AttributeID>Nivel Gravedad</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="c84c24a5-0425-4145-b212-988a81d026ea">
+          <AttributeID>Tipo Enfermedad</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="0c74b784-3290-4804-8ec7-b471fd5ad3c8">
+          <AttributeID>Codigo Enfermedad</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="58d2ffaf-b115-404d-a0b2-4598945060d9">
+      <ID>Dim Tiempo</ID>
+      <Name>Dim Tiempo</Name>
+      <DimensionID>Dim Tiempo</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="588e1329-d784-4479-b195-3def4c8f09e8">
+          <AttributeID>Id Tiempo</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="a060fcd9-36ed-49f7-b447-2e5e248d301a">
+          <AttributeID>Fecha</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="daf81367-ecb5-4fef-9dbc-04776d8f9327">
+          <AttributeID>Dia</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="6de3247a-0ec6-4ae8-8093-9ad39c072dc4">
+          <AttributeID>Mes</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="cdc971e9-a0df-4f4c-a1be-6795f111fc04">
+          <AttributeID>Año</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="396200ab-ec84-498d-93b9-4162e58d5ff0">
+          <AttributeID>Trimestre</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="1998f9b6-af1e-4e59-878d-515e21f31b12">
+          <AttributeID>Dia Semana</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+  </Dimensions>
+  <MeasureGroups>
+    <MeasureGroup dwd:design-time-name="e9568079-9cd1-48f9-b015-2c202569f33f">
+      <ID>Hecho Factura</ID>
+      <Name>Hecho Factura</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="85af575d-ec70-4a3f-b54a-625dc861a247">
+          <ID>Total Factura</ID>
+          <Name>Total Factura</Name>
+          <Source dwd:design-time-name="99911df5-b8ba-4188-b8b0-ff3bee83a575">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="7186c8f9-8793-4db2-b7c8-4475a148fbfd">
+              <TableID>dbo_HechoFactura</TableID>
+              <ColumnID>TotalFactura</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="0be60282-54b0-4cac-a29c-4756202662b5">
+          <ID>Recuento Hecho Factura</ID>
+          <Name>Recuento Hecho Factura</Name>
+          <AggregateFunction>Count</AggregateFunction>
+          <Source dwd:design-time-name="ffa604ec-1bff-4f0f-90d1-2873fcbeb028">
+            <DataType>Integer</DataType>
+            <DataSize>4</DataSize>
+            <Source xsi:type="RowBinding" dwd:design-time-name="f596c8a0-a452-444f-ab06-b06fe3afefe5">
+              <TableID>dbo_HechoFactura</TableID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="DegenerateMeasureGroupDimension" dwd:design-time-name="97901fb6-0c8e-4d29-a3f7-12a33649bd4c">
+          <CubeDimensionID>Hecho Factura</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="ae0d3df3-4400-4f27-b1fc-63e6b897417f">
+              <AttributeID>Id Factura</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="dfec811f-d47d-4ec2-a5d7-1ee0d074f699">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="312e8521-23b7-459a-b2f4-2f5c50587872">
+                    <TableID>dbo_HechoFactura</TableID>
+                    <ColumnID>idFactura</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="efc937e9-2805-44c4-bd8f-71ca1b6a9b5b">
+          <CubeDimensionID>Dim Paciente</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="51fa8585-2ad4-4c39-b98c-3a84bdc14162">
+              <AttributeID>Id Paciente</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="9c08a925-fbd8-43fe-807b-b44948e2fe60">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="58f3692a-8257-44d7-af36-2f2cb1c1ab28">
+                    <TableID>dbo_HechoFactura</TableID>
+                    <ColumnID>idPaciente</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="9a45479b-6937-4233-97f4-de31642c19ec">
+          <CubeDimensionID>Dim Medico</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="58da23fb-eb91-4375-96f7-fdc480c5e0c8">
+              <AttributeID>Id Medico</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="e06829dd-18a8-4ea1-b769-7cb3c48681e0">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="e6b819c8-274a-43fa-8986-996bafee7eb5">
+                    <TableID>dbo_HechoFactura</TableID>
+                    <ColumnID>idMedico</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="eb85e2f1-00af-432a-9053-81bb04993825">
+          <CubeDimensionID>Dim Consulta</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="2b6cf07b-1faf-441a-98d0-e60478384ba5">
+              <AttributeID>Id Consulta</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="b580028a-502b-4bd0-8e30-16c8b819c2d6">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="99364ecb-2ce3-4428-b543-aff6fe517ebb">
+                    <TableID>dbo_HechoFactura</TableID>
+                    <ColumnID>idConsulta</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="7ea810a9-b44c-4964-9bf7-6fe976863478">
+          <CubeDimensionID>Dim Examen</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="ecf6daa1-561b-4e75-8061-eac9dfa3e62b">
+              <AttributeID>Id Examen</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="eef80649-2f4b-48f4-9e18-8ec747206a4f">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="827f7387-2cda-4540-9653-c6b7f47ef5ef">
+                    <TableID>dbo_HechoFactura</TableID>
+                    <ColumnID>idExamen</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="213cbadd-3d1c-4baa-a2e4-ae646cd817e7">
+          <CubeDimensionID>Dim Enfermedad</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="8b2ef1f1-6d48-47a2-a2e0-453fd93cfb47">
+              <AttributeID>Id Enfermedad</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="2f57b203-661b-435f-95ed-448381e3505f">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="bb9e9840-a38b-48f9-b283-3aa0b7b9d210">
+                    <TableID>dbo_HechoFactura</TableID>
+                    <ColumnID>idEnfermedad</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="012f9dbe-92c5-4050-ac11-7caff513c96c">
+          <CubeDimensionID>Dim Tiempo</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="50e53f79-eb4c-4dc8-bf04-8b5f4a5ec24a">
+              <AttributeID>Id Tiempo</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="c1c396b2-d83d-44a8-b61f-d079751d39c3">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="cb204702-c648-4dbd-9822-431a57ca7bbc">
+                    <TableID>dbo_HechoFactura</TableID>
+                    <ColumnID>idTiempo</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+  </MeasureGroups>
+  <Source dwd:design-time-name="a65c97e1-1dbb-4c5f-bfb3-e6ed12bb2fa2">
+    <DataSourceViewID>Datawarehouse</DataSourceViewID>
+  </Source>
+</Cube>
